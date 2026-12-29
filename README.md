@@ -32,4 +32,46 @@ The dashboard focuses on several operational indicators:
 ## Key Analysis Areas
 
 ### 1. Operational Performance
-Examines patient volume and waiting time trends to understand clinic service
+Examines patient volume and waiting time trends to understand clinic service efficiency.
+
+### 2. Branch Performance
+Compares performance across clinic branches and identifies locations that may require further evaluation.
+
+### 3. Patient Experience
+Evaluates patient satisfaction and no-show patterns to identify potential areas for service improvement.
+
+### 4. Service-Level Analysis
+Examines differences in waiting time across medical services and identifies services that may need operational attention.
+
+## Tools & Methods
+
+- **Google Sheets** — Data processing, analysis, and dashboard development.
+- **Data Cleaning** — Preparing data for analysis.
+- **Exploratory Data Analysis (EDA)** — Identifying patterns and operational trends.
+- **Data Visualization** — Presenting KPIs and analytical findings.
+- **Performance Analysis** — Comparing operational results against targets.
+
+## Project Deliverable
+
+The main deliverable is a Google Sheets workbook containing the analysis and dashboard.
+
+The exported Excel workbook is available here:
+
+`data/clinic-operations-analytics.xlsx`
+
+## My Contribution
+
+This was a collaborative project involving six team members.
+
+My contribution focused on analyzing healthcare operational performance, interpreting analytical findings, and contributing to the development of insights and management recommendations.
+
+## Project Information
+
+- **Project Type:** Academic Group Project
+- **Domain:** Healthcare Analytics
+- **Team Size:** 6 Members
+- **Platform:** Google Sheets
+
+---
+
+*Turning healthcare operational data into meaningful insights for better decision-making.*
